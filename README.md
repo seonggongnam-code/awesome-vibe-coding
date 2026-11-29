@@ -21,6 +21,7 @@ Prompt-to-app platforms that generate frontend, backend, and deployment in minut
 * **[v0 by Vercel](https://v0.dev)** — Generative UI and full-stack React/Next.js component builder.
 * **[Replit Agent](https://replit.com)** — Collaborative browser IDE with an autonomous AI agent for building and hosting apps.
 * **[Firebase Studio](https://google.com)** — Cloud-based agentic development environment integrated with Google services.
+* **[Orkas](https://github.com/Orkas-AI/Orkas)** — Open-source desktop AI workspace for building and reviewing small web apps from a brief.
 
 ---
 
