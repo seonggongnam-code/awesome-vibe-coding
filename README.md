@@ -14,6 +14,7 @@ Places to discover, share, and get inspired by apps built with AI tools.
   * **Feedback Relay Challenge**: Voluntary maker-to-maker app testing and feedback relay across the App Gallery.
   * **Beginner Creation Guide & Quick Simulator** ([`getvibeshelf.com/beginner-guide`](https://getvibeshelf.com/beginner-guide)): AI builder matcher by conditions or natural-language features, starter prompts, and free-tier app recipes.
   * **Global Multi-Language Hub**: Dual-URL English (`getvibeshelf.com`) and Korean (`getvibeshelf.com/ko`) routes with automated multilingual translation.
+* **[DSH Explore](https://dshapp.ai/)** — Try interactive AI projects in the browser and adapt starter prompts for games, dashboards and 3D scenes.
 
 ---
 
